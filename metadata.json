@@ -1,0 +1,6 @@
+{
+  "name": "FolioCV",
+  "description": "Create job-winning resumes with live A4 preview, Guest Mode editing, AI CV generation, and crisp one-click PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
